@@ -1,5 +1,16 @@
 # Changelog
 
+## [2.1.1] - 2026-11-28
+
+### Changed
+
+- Updated integration tests to configure namespace mappings through the current `@teqfw/di` Container constructor.
+- Scoped TypeScript inputs to package ESM sources and dependency type maps; test files remain covered by the test suites.
+
+### Removed
+
+- Removed redundant local ESM-validator, Markdown-linter, and Prettier development dependencies and their npm scripts. ESM validation uses the globally installed validator.
+
 ## [2.1.0] - 2026-08-25
 
 ### Added (2.1.0)

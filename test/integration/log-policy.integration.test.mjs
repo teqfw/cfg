@@ -20,9 +20,12 @@ async function withRoot(operation) {
 }
 
 async function runtime(entries = {}) {
-  const container = new Container();
-  container.addNamespaceRoot('TeqFw_Cfg_', cfgRoot, '.mjs');
-  container.addNamespaceRoot('TeqFw_Log_', logRoot, '.mjs');
+  const container = new Container({
+    namespaces: [
+      {prefix: 'TeqFw_Cfg_', target: cfgRoot, defaultExt: '.mjs'},
+      {prefix: 'TeqFw_Log_', target: logRoot, defaultExt: '.mjs'},
+    ],
+  });
   const loader = await container.get('TeqFw_Cfg_Loader$');
   const object = await container.get('TeqFw_Cfg_Source_Object$');
   await loader.load([object.create(entries)]);

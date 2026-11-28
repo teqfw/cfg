@@ -10,9 +10,13 @@ import {fileURLToPath} from 'node:url';
 const sourceRoot = fileURLToPath(new URL('../../src', import.meta.url));
 
 function createContainer() {
-    const container = new Container();
-    container.addNamespaceRoot('TeqFw_Cfg_', sourceRoot, '.mjs');
-    return container;
+    return new Container({
+        namespaces: [{
+            prefix: 'TeqFw_Cfg_',
+            target: sourceRoot,
+            defaultExt: '.mjs',
+        }],
+    });
 }
 
 test('documented cfg CDC tokens resolve through a real TeqFW container', async () => {
