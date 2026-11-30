@@ -12,7 +12,7 @@ Explicit configuration sources give the host a stable snapshot while application
 
 ## Why use it
 
-Ordered sources provide deterministic precedence. A Reader returns detached raw namespace fragments for package-owned conversion and validation.
+Ordered sources give applications deterministic precedence across configuration inputs. A Reader returns detached raw namespace fragments so each package can convert and validate its own settings.
 
 ## Getting started
 
