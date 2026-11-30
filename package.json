@@ -1,14 +1,17 @@
 {
   "name": "@teqfw/cfg",
   "version": "2.1.1",
-  "description": "Configuration package for Tequila Framework applications: load .env files and provide typed configuration through the DI container.",
+  "description": "Host-controlled configuration sources and package-owned settings for modular TeqFW applications.",
   "keywords": [
     "configuration",
     "config",
     "env",
     "dotenv",
+    "javascript",
     "teqfw",
-    "tequila framework"
+    "tequila framework",
+    "modular applications",
+    "agent skills"
   ],
   "homepage": "https://github.com/teqfw/cfg#readme",
   "bugs": {
