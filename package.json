@@ -1,6 +1,6 @@
 {
   "name": "@teqfw/cfg",
-  "version": "2.1.1",
+  "version": "2.1.2",
   "description": "Host-controlled configuration sources and package-owned settings for modular TeqFW applications.",
   "keywords": [
     "configuration",

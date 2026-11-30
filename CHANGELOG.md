@@ -1,5 +1,10 @@
 # Changelog
 
+
+## 2.1.2 - 2026-11-30
+
+- Align package documentation, local TeqFW icon, metadata, and Agent Skill discovery with the shared platform identity.
+
 ## [2.1.1] - 2026-11-28
 
 ### Changed
