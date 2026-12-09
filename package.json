@@ -3,68 +3,52 @@
   "version": "2.1.2",
   "description": "Host-controlled configuration sources and package-owned settings for modular TeqFW applications.",
   "keywords": [
-    "teqfw",
-    "tequila-framework",
-    "modular-applications",
     "agent-skills",
-    "configuration",
     "config",
-    "env",
+    "configuration",
     "dotenv",
-    "javascript"
+    "env",
+    "javascript",
+    "modular-applications",
+    "teqfw",
+    "tequila-framework"
   ],
   "homepage": "https://github.com/teqfw/cfg#readme",
   "bugs": {
     "url": "https://github.com/teqfw/cfg/issues"
   },
-  "license": "Apache-2.0",
-  "author": {
-    "name": "Alex Gusev",
-    "email": "alex@flancer64.com",
-    "url": "https://wiredgeese.com/"
-  },
-  "files": [
-    "skills/",
-    "LICENSE",
-    "src/",
-    "CHANGELOG.md",
-    "jsconfig.json",
-    "README.md",
-    "types.d.ts"
-  ],
-  "types": "types.d.ts",
-  "type": "module",
-  "teqfw": {
-    "fw": {
-      "di": {
-        "namespaces": [
-          {
-            "prefix": "TeqFw_Cfg_",
-            "path": "./src",
-            "ext": ".mjs"
-          }
-        ]
-      }
-    }
-  },
   "repository": {
     "type": "git",
     "url": "git+https://github.com/teqfw/cfg.git"
   },
-  "scripts": {
-    "test:unit": "node test/run-suite.mjs unit",
-    "test:integration": "node test/run-suite.mjs integration",
-    "test:acceptance": "node test/run-suite.mjs acceptance",
-    "test:publish": "node test/run-suite.mjs publish",
-    "test": "npm run test:unit && npm run test:integration && npm run test:acceptance && npm run test:publish",
-    "typecheck": "tsc -p jsconfig.json"
-  },
-  "engines": {
-    "node": ">=20"
-  },
   "funding": {
     "type": "individual",
     "url": "https://github.com/sponsors/teqfw"
+  },
+  "license": "Apache-2.0",
+  "author": {
+    "email": "alex@flancer64.com",
+    "name": "Alex Gusev",
+    "url": "https://wiredgeese.com/"
+  },
+  "type": "module",
+  "types": "types.d.ts",
+  "files": [
+    "CHANGELOG.md",
+    "jsconfig.json",
+    "LICENSE",
+    "README.md",
+    "skills/",
+    "src/",
+    "types.d.ts"
+  ],
+  "scripts": {
+    "test": "npm run test:unit && npm run test:integration && npm run test:acceptance && npm run test:publish",
+    "test:acceptance": "node test/run-suite.mjs acceptance",
+    "test:integration": "node test/run-suite.mjs integration",
+    "test:publish": "node test/run-suite.mjs publish",
+    "test:unit": "node test/run-suite.mjs unit",
+    "typecheck": "tsc -p jsconfig.json"
   },
   "dependencies": {
     "@teqfw/log": ">=2.1.0"
@@ -73,5 +57,21 @@
     "@types/node": "^26.1.1",
     "typescript": "^5.9.3",
     "typescript-language-server": "^5.3.0"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "teqfw": {
+    "fw": {
+      "di": {
+        "namespaces": [
+          {
+            "ext": ".mjs",
+            "path": "./src",
+            "prefix": "TeqFw_Cfg_"
+          }
+        ]
+      }
+    }
   }
 }
